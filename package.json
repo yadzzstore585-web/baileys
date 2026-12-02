@@ -1,0 +1,14 @@
+{
+  "name": "jiadbaileys",
+  "version": "1.0.0",
+  "description": "Library WhatsApp ringan berbasis Baileys",
+  "main": "index.js",
+  "type": "commonjs",
+  "author": "Jiad",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "jimp": "1.6.1",
+    "pino": "^9.0.0"
+  }
+}
